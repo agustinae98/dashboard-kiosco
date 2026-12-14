@@ -71,4 +71,4 @@ La carpeta `privado/` y la base real están en `.gitignore`, así que **nunca se
 - Separar los datos públicos de los privados.
 
 ---
-Hecho por **Agustina Acevedo** · [Portfolio](https://agustinae98.github.io/portfolio-true/) · [GitHub](https://github.com/agustinae98)
+Hecho por **Agustina Acevedo** · [Portfolio](https://agustinae98.github.io/portfolio-agustina-acevedo/) · [GitHub](https://github.com/agustinae98)
